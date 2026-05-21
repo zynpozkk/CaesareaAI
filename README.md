@@ -9,6 +9,15 @@
 ![Gradio](https://img.shields.io/badge/UI-Gradio-yellow)
 
 ---
+## 🎬 Demo Video
+
+👉 [Demo Videosunu İzle (Google Drive)](https://drive.google.com/file/d/1aMz-zAwwStYyPJz1XqP9Au-NnaJ4MeTP/view?usp=sharing)
+
+---
+
+## 📸 Ekran Görüntüleri
+
+*Yakında eklenecek*
 
 ## 🎯 Proje Hakkında
 
@@ -112,10 +121,15 @@ Hücre 12 → Web arayüzü başlat
 
 ---
 
+
 ## 📸 Ekran Görüntüleri
 
-*Yakında eklenecek*
+(https://raw.githubusercontent.com/zynpozkk/CaesareaAI/main/1.png)
 
----
+(https://raw.githubusercontent.com/zynpozkk/CaesareaAI/main/2.png)
+
+(https://raw.githubusercontent.com/zynpozkk/CaesareaAI/main/3.png)
+
+(https://raw.githubusercontent.com/zynpozkk/CaesareaAI/main/4.png)
 
 ⭐ Beğendiyseniz star atmayı unutmayın!
